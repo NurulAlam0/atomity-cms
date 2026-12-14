@@ -89,11 +89,11 @@ export function ContentListCanvas() {
   const onSortChange = (key: string) => {
     setSort((current) => ({
       key,
-      direction:  
+      direction:
         current.key === key ? (current.direction === "asc" ? "desc" : "asc") : key === "title" ? "asc" : "desc",
     }));
     setPage(0);
-  
+  };
 
   const newContentButton = (small = false) => (
     <button type="button" className={small ? "btn btn-primary btn-sm" : "btn btn-primary"} onClick={() => setChoosingType(true)}>
